@@ -1,0 +1,16 @@
+<layer>
+  <name>investor_target_pairs</name>
+  <id>LayerInfoImpl-f62cbc1:1a21c6d10d3:-7ff2</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-6c342cb1:1a21c2a6fac:-8000</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-f62cbc1:1a21c6d10d3:-7ff3</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-11-27 10:08:51.614 UTC</dateCreated>
+</layer>

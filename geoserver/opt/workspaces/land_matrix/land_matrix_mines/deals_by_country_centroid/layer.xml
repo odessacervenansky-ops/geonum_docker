@@ -1,0 +1,17 @@
+<layer>
+  <name>deals_by_country_centroid</name>
+  <id>LayerInfoImpl-f62cbc1:1a21c6d10d3:-7ff5</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-2ace522f:1a21c8c47d7:-7ff9</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-f62cbc1:1a21c6d10d3:-7ff6</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-11-27 10:08:26.411 UTC</dateCreated>
+  <dateModified>2026-11-27 10:38:53.787 UTC</dateModified>
+</layer>
