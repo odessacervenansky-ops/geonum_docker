@@ -5029,3 +5029,11 @@ Request: getCapabilities
 	RootLayerEnabled = null
 	UpdateSequence = null
 	Version = 1.1.1
+27 Nov 10:55:49 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+27 Nov 10:55:49 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+27 Nov 10:55:49 CONFIG [gwc.layer] - Loaded 4 tile layers in 31.99 ms
+27 Nov 10:55:49 CONFIG [gwc.layer] - GeoServer TileLayer store base directory is: gwc-layers
+27 Nov 10:55:49 CONFIG [gwc.layer] - Loading tile layers from gwc-layers
+27 Nov 10:55:49 CONFIG [gwc.layer] - Loaded 4 tile layers in 22.21 ms
+27 Nov 10:55:50 WARN   [support.DisposableBeanAdapter] - Custom destroy method 'destroy' on bean with name 'gwcMemoryBlobStore' threw an exception: java.util.concurrent.RejectedExecutionException: Task java.util.concurrent.FutureTask@120776a4[Not completed, task = org.geowebcache.storage.blobstore.memory.MemoryBlobStore$BlobStoreTask@45476463] rejected from java.util.concurrent.ThreadPoolExecutor@4882bcce[Shutting down, pool size = 1, active threads = 0, queued tasks = 0, completed tasks = 1]
+27 Nov 10:55:50 INFO   [geoserver.logging] - Beginning GeoServer cleanup sequence
